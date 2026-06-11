@@ -1,0 +1,5 @@
+# Arquivos sensíveis ou específicos da máquina — não versionar
+projects_memory.md
+prompts_location.md
+.env
+env.md

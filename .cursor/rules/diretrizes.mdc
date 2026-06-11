@@ -1,0 +1,19 @@
+---
+description: Diretrizes operacionais do projeto para agentes de IA
+globs: ["**/*"]
+alwaysApply: true
+---
+
+# Diretrizes do Projeto — Cursor
+
+Leia o arquivo `diretrizes.md` na raiz do projeto como fonte primária de instruções antes de qualquer tarefa.
+
+O arquivo `diretrizes.md` contém:
+- Setup inicial obrigatório
+- Regras de memória do projeto
+- Processo obrigatório de execução
+- Restrições e princípios de entrega
+
+> **Nota para replicação:** Idealmente este arquivo deve apontar para o conteúdo de `diretrizes.md`.
+> O Cursor não suporta symlinks diretamente em `.cursor/rules/`, por isso este arquivo
+> serve como ponto de entrada que instrui o agente a ler `diretrizes.md`.
